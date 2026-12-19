@@ -51,7 +51,8 @@ export function SiteHeader() {
               About
             </Link>
             <a href={CONCRETE_APP_URL} className={styles.cta}>
-              Open Concrete
+              <span className={styles.ctaFull}>Open the web app</span>
+              <span className={styles.ctaShort}>Open app</span>
             </a>
             <button
               type="button"
@@ -72,6 +73,11 @@ export function SiteHeader() {
       <div id="site-menu" className={`${styles.menu} ${open ? styles.menuOpen : ""}`} hidden={!open}>
         <div className="wrap">
           <ul className={styles.menuList}>
+            <li>
+              <a href={CONCRETE_APP_URL} className={styles.menuItem}>
+                <span className={styles.menuName}>Open the web app</span>
+              </a>
+            </li>
             {CORE.map((f) => (
               <li key={f.slug}>
                 <Link href={`/${f.slug}`} className={styles.menuItem}>

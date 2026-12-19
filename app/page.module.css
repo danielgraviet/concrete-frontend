@@ -17,16 +17,14 @@
 .title span { color: var(--signal); }
 .heroGrid :global(.lede) { max-width: 35ch; margin-bottom: 28px; }
 
-.textLink {
-  align-self: center;
-  font-size: 14px;
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.webIntro {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
 }
 
-.workflow { scroll-margin-top: var(--header-h); }
+.webIntro :global(.lede) { max-width: 46ch; }
 
-.tryLede { margin-top: 12px; max-width: 52ch; }
 .cta { padding: 56px 0; }
 .cta :global(.btn--solid) { background: var(--paper); color: var(--ink); }
 .cta :global(.btn--solid:hover) { background: var(--signal); color: var(--paper); }

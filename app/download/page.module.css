@@ -11,6 +11,11 @@
   grid-column: 1 / -1;
 }
 
+.title {
+  max-width: 12ch;
+  font-size: clamp(48px, 7.2vw, 108px);
+}
+
 .lede {
   grid-column: 1 / span 6;
   padding-top: 24px;
@@ -107,6 +112,18 @@
 .faq {
   grid-column: 7 / span 6;
   border-top: 1px solid var(--ink);
+}
+
+.faq a {
+  border-bottom: 1px solid currentColor;
+}
+
+.faq a:hover {
+  color: var(--signal);
+}
+
+.faq > p:first-child {
+  padding: 18px 0 8px;
 }
 
 .item {

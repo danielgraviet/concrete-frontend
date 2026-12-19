@@ -106,7 +106,12 @@
   color: var(--paper);
   font-size: 14px;
   font-weight: 600;
+  white-space: nowrap;
   transition: background-color 0.15s ease;
+}
+
+.ctaShort {
+  display: none;
 }
 
 .cta:hover {
@@ -227,4 +232,6 @@
 
 @media (max-width: 420px) {
   .cta { padding: 0 10px; font-size: 12px; }
+  .ctaFull { display: none; }
+  .ctaShort { display: inline; }
 }

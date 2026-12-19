@@ -1,6 +1,5 @@
 import { Icon } from "@/components/Icon";
 import { QuizPreview } from "@/components/QuizPreview";
-import { TryIt } from "@/components/TryIt";
 import { CONCRETE_APP_URL } from "@/lib/app-url";
 import styles from "./page.module.css";
 
@@ -26,7 +25,6 @@ export default function Home() {
               <a href={CONCRETE_APP_URL} className="btn btn--solid">
                 Make a quiz <span className="arrow"><Icon name="arrow" /></span>
               </a>
-              <a href="#try-it" className={styles.textLink}>Try it free</a>
             </div>
           </div>
           <QuizPreview />
@@ -67,13 +65,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="try-it" className={`section section--chrome ${styles.workflow}`}>
-        <div className="wrap">
-          <h2 className="h2">Try it on your own notes</h2>
-          <p className={`lede ${styles.tryLede}`}>
-            Paste your notes and get a quick quiz made the same way Concrete makes them. You get one free quiz, saved to your new account.
+      <section className="section section--chrome">
+        <div className={`wrap ${styles.webIntro}`}>
+          <p className="label">Web app</p>
+          <h2 className="h2">Make the quiz in your browser.</h2>
+          <p className="lede">
+            Open Concrete, add your notes, and practice. The web app is the latest version, with nothing to install.
           </p>
-          <TryIt />
+          <a href={CONCRETE_APP_URL} className="btn btn--solid">
+            Open Concrete <span className="arrow"><Icon name="arrow" /></span>
+          </a>
         </div>
       </section>
 
