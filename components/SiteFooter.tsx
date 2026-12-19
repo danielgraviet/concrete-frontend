@@ -29,8 +29,9 @@ export function SiteFooter() {
           <div className={styles.col}>
             <p className="label">Concrete</p>
             <ul>
-              <li><a href={CONCRETE_APP_URL}>Open Concrete</a></li>
+              <li><a href={CONCRETE_APP_URL}>Open the web app</a></li>
               <li><Link href="/about">About</Link></li>
+              <li><Link href="/download">Desktop preview</Link></li>
               <li>
                 <a href={SITE.issues} target="_blank" rel="noreferrer">
                   Report a bug <Icon name="external" />
@@ -42,6 +43,10 @@ export function SiteFooter() {
 
         <div className={styles.bottom}>
           <span>Concrete</span>
+          <nav className={styles.legal} aria-label="Legal">
+            <Link href="/privacy">Privacy</Link>
+            <Link href="/terms">Terms</Link>
+          </nav>
         </div>
       </div>
     </footer>

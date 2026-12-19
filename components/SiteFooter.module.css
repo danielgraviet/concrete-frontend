@@ -54,10 +54,29 @@
   border-top: 1px solid var(--ink);
   display: flex;
   justify-content: space-between;
+  align-items: center;
   flex-wrap: wrap;
   gap: 8px 24px;
   font-size: 13px;
   color: var(--muted);
+}
+
+.legal {
+  display: flex;
+  gap: 20px;
+}
+
+.legal a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.legal a:hover {
+  color: var(--signal);
 }
 
 @media (max-width: 900px) {

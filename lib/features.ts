@@ -240,6 +240,7 @@ export const SITE = {
   name: "Concrete",
   url: "https://www.useconcrete.app",
   tagline: "Practice from your own course material.",
+  supportEmail: "support@useconcrete.app",
   github: "https://github.com/danielgraviet/concrete",
   issues: "https://github.com/danielgraviet/concrete/issues/new",
   openIssues: "https://github.com/danielgraviet/concrete/issues",

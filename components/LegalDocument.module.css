@@ -1,0 +1,101 @@
+.hero {
+  padding: 56px 0 72px;
+  scroll-margin-top: var(--header-h);
+}
+
+.sections {
+  padding-bottom: 72px;
+}
+
+.hero :global(.grid) {
+  row-gap: 28px;
+}
+
+.kicker,
+.title,
+.updated {
+  grid-column: 1 / -1;
+}
+
+.title {
+  max-width: 11ch;
+  font-size: clamp(48px, 7.4vw, 104px);
+}
+
+.dot {
+  color: var(--signal);
+}
+
+.lede {
+  grid-column: 1 / span 8;
+  max-width: 52ch;
+}
+
+.lede :global(.lede) {
+  max-width: none;
+}
+
+.updated {
+  color: var(--muted);
+}
+
+.section {
+  padding: 32px 0;
+  border-top: 1px solid var(--ink);
+  row-gap: 12px;
+  align-items: start;
+}
+
+.section:last-child {
+  border-bottom: 1px solid var(--ink);
+}
+
+.index {
+  grid-column: 1 / span 2;
+  padding-top: 8px;
+}
+
+.copy {
+  grid-column: 3 / span 8;
+  display: grid;
+  gap: 14px;
+}
+
+.copy :global(.body),
+.copy ul {
+  max-width: 68ch;
+}
+
+.copy ul {
+  margin: 0;
+  padding-left: 1.15em;
+  color: var(--gray-11);
+  line-height: 1.55;
+}
+
+.copy li + li {
+  margin-top: 8px;
+}
+
+.copy a {
+  font-weight: 500;
+  border-bottom: 1px solid currentColor;
+}
+
+.copy a:hover,
+.lede a:hover {
+  color: var(--signal);
+}
+
+.lede a {
+  font-weight: 500;
+  border-bottom: 1px solid currentColor;
+}
+
+@media (max-width: 900px) {
+  .lede,
+  .index,
+  .copy {
+    grid-column: 1 / -1;
+  }
+}
